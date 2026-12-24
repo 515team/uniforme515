@@ -32,15 +32,11 @@
   .card h2 .n{width:26px;height:26px;border-radius:50%;background:var(--accent);color:#111;font-size:13px;
     display:grid;place-items:center;font-weight:800;flex-shrink:0}
   .card .sub{color:var(--muted);font-size:14px;margin-bottom:16px}
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .full{grid-column:1/-1}
   label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px;font-weight:500}
   input,select{width:100%;background:var(--card2);border:1px solid var(--line);color:var(--txt);
     padding:13px 14px;border-radius:12px;font:15px Inter;outline:none}
   input::placeholder{color:#6b717c}
   input:focus,select:focus{border-color:var(--accent)}
-  input:disabled,select:disabled{opacity:.6}
   .aviso{display:flex;gap:12px;align-items:flex-start;background:rgba(255,176,32,.08);
     border:1px solid rgba(255,176,32,.4);border-left:4px solid var(--accent2);border-radius:12px;
     padding:14px 16px;margin-bottom:16px;font-size:14px;color:#ffe2a8;line-height:1.5}
@@ -50,49 +46,31 @@
     background:var(--card2);transition:.2s;margin:0;color:var(--txt)}
   .sel-card:hover{border-color:#4a505c}
   .sel-card.sel{border-color:var(--accent);background:rgba(255,90,31,.08)}
-  .sel-card.lock{cursor:not-allowed;opacity:.4}
   .dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--muted);flex-shrink:0;display:grid;place-items:center}
   .sel .dot{border-color:var(--accent)}
   .sel .dot::after{content:'';width:11px;height:11px;border-radius:50%;background:var(--accent)}
-  .opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .opt .top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px}
-  .opt h3{font-size:16px}
-  .opt ul{list-style:none;font-size:13px;color:var(--muted);margin-bottom:10px}
-  .opt ul li{display:flex;justify-content:space-between;padding:2px 0}
-  .opt .old{color:var(--muted);text-decoration:line-through;font-size:14px}
-  .opt .price{font-size:22px;font-weight:800;color:var(--accent2)}
-  .opt .desc{display:inline-block;background:rgba(34,197,94,.15);color:var(--ok);font-size:11px;font-weight:700;
-    padding:3px 8px;border-radius:999px;margin-left:6px;vertical-align:4px}
-  .opt .plan{font-size:11.5px;color:var(--muted);margin-top:6px;line-height:1.45}
-  .manga-tit{font-size:14px;font-weight:600;margin:18px 0 10px}
-  .mangas,.colores{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .manga,.color{display:flex;align-items:center;gap:12px}
-  .manga b,.color b{display:block;font-size:15px}
-  .manga small,.color small{color:var(--muted);font-size:12px}
-  .manga .extra{margin-left:auto;font-weight:800;color:var(--accent2);white-space:nowrap}
-  .swatch{margin-left:auto;width:30px;height:30px;border-radius:50%;border:2px solid rgba(255,255,255,.25);flex-shrink:0;
-    box-shadow:inset 0 -6px 10px rgba(0,0,0,.25)}
-  /* Jersey adicional */
-  .adicional{display:flex;align-items:center;gap:14px;border-style:dashed}
-  .adicional.sel{border-style:solid}
-  .adicional .chk{width:24px;height:24px;border-radius:7px;border:2px solid var(--muted);flex-shrink:0;display:grid;place-items:center;
-    font-size:15px;font-weight:800;color:#111}
-  .adicional.sel .chk{background:var(--accent);border-color:var(--accent)}
-  .adicional.sel .chk::after{content:'✓'}
-  .adicional b{display:block;font-size:15px}
-  .adicional small{display:block;color:var(--muted);font-size:12px;margin-top:2px;line-height:1.4}
-  .adicional .der{margin-left:auto;text-align:right;display:flex;align-items:center;gap:10px}
-  .adicional .precio{font-weight:800;color:var(--accent2);white-space:nowrap}
-  .adicional.dis{opacity:.45;cursor:not-allowed}
-  .generos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
-  .genero{display:flex;align-items:center;gap:12px;font-weight:600;font-size:16px}
-  .genero .ico{font-size:22px}
+  .swatch{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid rgba(255,255,255,.25);vertical-align:-2px;margin-right:4px}
+  .colores{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+  .color{display:flex;align-items:center;gap:12px}
+  .color .swatch{width:26px;height:26px;margin-left:auto}
+  /* Resumen del pedido */
+  .pedido{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .pedido .it{background:var(--card2);border-radius:12px;padding:10px 12px}
+  .pedido .it small{display:block;color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em}
+  .pedido .it b{font-size:14.5px}
+  .pedido .full{grid-column:1/-1}
+  .resumen{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 0}
+  .kpi{background:var(--card2);border-radius:12px;padding:12px;text-align:center}
+  .kpi small{color:var(--muted);font-size:12px}
+  .kpi div{font-size:18px;font-weight:800;margin-top:4px}
+  /* Pagos */
   .pagos{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
   .pago{display:flex;flex-direction:column;gap:8px}
   .pago .head{display:flex;align-items:center;justify-content:space-between}
   .pago .lbl{font-size:13px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
   .pago b{font-size:22px}
   .pago .nota{font-size:11px;color:var(--accent2);line-height:1.35}
+  .pago .fecha{font-size:10.5px;color:var(--muted);align-self:flex-start}
   .pago.done{opacity:.5;cursor:not-allowed}
   .pago.bloq{opacity:.45;cursor:not-allowed;border-style:dashed}
   .pago.total{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;
@@ -100,23 +78,22 @@
   .pago.total.sel{border-style:solid}
   .pago.total .izq{display:flex;align-items:center;gap:12px}
   .pago.total small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
-  .pago.total small.lim{font-size:11px;color:var(--accent2);font-weight:600}
   .separador{grid-column:1/-1;display:flex;align-items:center;gap:10px;color:var(--muted);font-size:12px;
     text-transform:uppercase;letter-spacing:.08em}
   .separador::before,.separador::after{content:'';flex:1;height:1px;background:var(--line)}
-  .vacio{border:2px dashed var(--line);border-radius:14px;padding:20px;text-align:center;color:var(--muted);font-size:14px}
   .calendario{background:linear-gradient(135deg,rgba(255,90,31,.08),rgba(255,176,32,.05));border:1px solid rgba(255,176,32,.25);
     border-radius:12px;padding:10px 12px;margin-bottom:14px}
-  .calendario .cal-tit{display:flex;align-items:center;gap:6px;font-weight:600;font-size:12px;color:var(--muted);
-    text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+  .calendario .cal-tit{font-weight:600;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
   .cal-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
   .cal-step{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:6px 8px;display:flex;align-items:center;gap:8px}
+  .cal-step.cerrada{opacity:.5}
   .cal-step .num{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;flex-shrink:0;
     background:linear-gradient(90deg,var(--accent),var(--accent2));color:#111;font-weight:800;font-size:10px}
-  .cal-step .dia{font-size:12px;font-weight:700;color:var(--txt);line-height:1.2}
+  .cal-step.cerrada .num{background:var(--muted)}
+  .cal-step .dia{font-size:12px;font-weight:700;line-height:1.2}
   .cal-step .monto{font-size:11px;color:var(--accent2);font-weight:600}
   .cal-nota{font-size:11px;color:#ffd58a;margin-top:8px;line-height:1.4}
-  .pago .fecha{font-size:10.5px;color:var(--muted);align-self:flex-start}
+  /* Nequi */
   .nequi{background:linear-gradient(135deg,rgba(218,0,129,.18),rgba(32,0,60,.35));border:1px solid rgba(218,0,129,.5);
     border-radius:14px;padding:16px;margin-bottom:16px}
   .nequi .tit{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:12px}
@@ -135,7 +112,7 @@
   .tag.Rechazado{background:rgba(239,68,68,.15);color:var(--bad)}
   .tag.Disponible{background:rgba(255,255,255,.07);color:var(--muted)}
   .tag.Bloqueada{background:rgba(255,255,255,.04);color:var(--muted);border:1px dashed var(--line)}
-  .drop{border:2px dashed var(--line);border-radius:14px;padding:26px;text-align:center;cursor:pointer;color:var(--muted);transition:.2s}
+  .drop{border:2px dashed var(--line);border-radius:14px;padding:26px;text-align:center;cursor:pointer;color:var(--muted);transition:.2s;display:block}
   .drop:hover,.drop.over{border-color:var(--accent);color:var(--txt)}
   .drop input{display:none}
   .drop .ico{font-size:30px;margin-bottom:6px}
@@ -148,25 +125,18 @@
   .row{display:flex;gap:10px}
   .row input{flex:1}
   .row .btn{width:auto;padding:0 22px}
-  .info{background:rgba(255,176,32,.08);border:1px solid rgba(255,176,32,.3);color:#ffd58a;
-    border-radius:12px;padding:12px 14px;font-size:14px;margin-bottom:14px;display:none}
   .resumen-sel{background:var(--card2);border-radius:12px;padding:12px 14px;font-size:14px;margin-top:14px;display:none}
   .resumen-sel b{color:var(--accent2)}
-  .msg{border-radius:12px;padding:14px;font-size:14px;margin-top:14px;display:none}
+  .msg{border-radius:12px;padding:14px;font-size:14px;margin-top:14px;display:none;line-height:1.5}
   .msg.ok{background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.4);color:#86efac}
   .msg.err{background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.4);color:#fca5a5}
-  .resumen{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
-  .kpi{background:var(--card2);border-radius:12px;padding:12px;text-align:center}
-  .kpi small{color:var(--muted);font-size:12px}
-  .kpi div{font-size:18px;font-weight:800;margin-top:4px}
-  .bar{height:10px;background:var(--card2);border-radius:999px;overflow:hidden;margin-bottom:16px}
+  .msg.info{background:rgba(255,176,32,.08);border:1px solid rgba(255,176,32,.3);color:#ffd58a}
+  .bar{height:10px;background:var(--card2);border-radius:999px;overflow:hidden;margin:16px 0}
   .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));width:0;transition:width .8s}
   table{width:100%;border-collapse:collapse;font-size:14px}
   th,td{text-align:left;padding:10px 6px;border-bottom:1px solid var(--line)}
   th{color:var(--muted);font-weight:500;font-size:12px;text-transform:uppercase}
   .hidden{display:none!important}
-  .check{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);margin:4px 0 16px}
-  .check input{width:auto;margin-top:2px}
   .terminos .ver{font-size:12px;opacity:.7}
   .tyc-box{background:var(--card2);border:1px solid var(--line);border-radius:12px;margin-bottom:14px;overflow:hidden}
   .tyc-box summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px;font-weight:600;font-size:14px;user-select:none}
@@ -184,14 +154,15 @@
   .tyc{font-size:13.5px;color:#c9ced6;line-height:1.55;max-height:300px;overflow:auto;padding:14px 16px 14px 34px}
   .tyc li{margin-bottom:8px}
   .tyc b{color:#fff}
+  .check{display:flex;gap:10px;align-items:flex-start;font-size:13px}
   .check.acepta{background:rgba(255,90,31,.08);border:1px solid rgba(255,90,31,.35);border-radius:12px;padding:12px 14px;margin:0;color:var(--txt)}
-  .check.acepta input{width:18px;height:18px;accent-color:var(--accent);flex-shrink:0}
+  .check.acepta input{width:18px;height:18px;accent-color:var(--accent);flex-shrink:0;margin-top:2px}
   footer{text-align:center;color:var(--muted);font-size:12px;margin-top:20px}
   .loader{display:inline-block;width:16px;height:16px;border:2px solid #111;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite;vertical-align:-3px;margin-right:8px}
   @keyframes spin{to{transform:rotate(360deg)}}
-  @media(max-width:600px){.grid,.opts,.grid3,.mangas,.colores{grid-template-columns:1fr}.kpi div{font-size:15px}
+  @media(max-width:600px){.pedido,.colores{grid-template-columns:1fr}.kpi div{font-size:15px}
     .cal-step{flex-direction:column;align-items:flex-start;gap:2px}.cal-steps{gap:6px}
-    .adicional{flex-wrap:wrap}.adicional .der{width:100%;justify-content:flex-end}}
+    .row{flex-direction:column}.row .btn{padding:14px}}
 </style>
 </head>
 <body>
@@ -201,123 +172,109 @@
     <img class="logo" src="PEGA_AQUI_TU_LOGO" alt="Cinco Quince 515" onerror="this.style.display='none'">
     <div class="badge">Cinco Quince × Suarez Clothing</div>
     <h1>Nuevo uniforme <span>515</span></h1>
-    <p>Reserva tu uniforme, reporta tus pagos y consulta tu estado de cuenta.</p>
+    <p>Reporta tus pagos pendientes y consulta tu estado de cuenta.</p>
   </header>
   <div class="tabs">
-    <button class="tab active" data-tab="registro">Registrar pago</button>
-    <button class="tab" data-tab="consulta">Consultar mis pagos</button>
+    <button class="tab active" data-tab="registro" type="button">Registrar pago</button>
+    <button class="tab" data-tab="consulta" type="button">Consultar mis pagos</button>
   </div>
+
   <form id="formRegistro" autocomplete="on" novalidate>
-    <div class="card">
-      <h2><span class="n">1</span>Tus datos</h2>
-      <p class="sub">Si ya reportaste un pago, al escribir tu cédula cargamos tu información.</p>
-      <div class="info" id="infoExistente"></div>
-      <div class="grid">
-        <div class="full"><label>Cédula *</label><input id="cedula" inputmode="numeric" placeholder="Sin puntos ni espacios"></div>
-        <div class="full"><label>Nombre y apellido *</label><input id="nombre" autocomplete="name" placeholder="Ej: Juan Pérez"></div>
-        <div><label>Celular / WhatsApp *</label><input id="celular" inputmode="tel" maxlength="10"></div>
-        <div><label>Correo</label><input id="correo" type="email"></div>
-      </div>
+    <div class="aviso">
+      <span class="ico">🔒</span>
+      <div><b>La producción ya cerró.</b> No se reciben pedidos nuevos ni primeros pagos.
+      Aquí solo puedes reportar la <b>cuota 2</b>, la <b>cuota 3</b> o el <b>pago total de tu saldo</b>.</div>
     </div>
+
     <div class="card">
-      <h2><span class="n">2</span>¿Qué quieres comprar?</h2>
-      <p class="sub">Valores con IVA incluido. El uniforme completo tiene precio especial.</p>
-      <div class="aviso">
-        <span class="ico">⚠️</span>
-        <div><b>Importante:</b> los precios pueden variar según la cantidad total del pedido.
-        Para sostener estos valores se requiere un mínimo de <b><span class="minimo">50</span> unidades de cada prenda</b>
-        (jersey, badana y medias).</div>
+      <h2><span class="n">1</span>Valida tu cédula</h2>
+      <p class="sub">Escribe la cédula con la que registraste tu primer pago.</p>
+      <div class="row">
+        <input id="cedula" inputmode="numeric" placeholder="Sin puntos ni espacios">
+        <button class="btn" id="btnValidar" type="button">Validar</button>
       </div>
-      <div class="opts" id="opciones"></div>
-      <div class="manga-tit">Color del jersey *</div>
-      <div class="colores" id="colores"></div>
-      <div class="manga-tit">Manga del jersey</div>
-      <div class="mangas" id="mangas"></div>
-      <div class="manga-tit">¿Quieres un jersey adicional?</div>
-      <div class="sel-card adicional" id="adicional" role="checkbox" tabindex="0">
-        <span class="chk"></span>
-        <div><b>Jersey adicional</b><small id="adicionalTxt">Primero elige tu opción de compra y el color del jersey.</small></div>
-        <div class="der"><span class="swatch hidden" id="adicionalSwatch"></span><span class="precio">+<span class="precioAdic">$220.000</span></span></div>
-      </div>
+      <div class="msg" id="msgValidar"></div>
     </div>
-    <div class="card">
-      <h2><span class="n">3</span>Género y tallas</h2>
-      <p class="sub">Elige primero el corte (hombre o mujer) y luego tus tallas.</p>
-      <div class="generos" id="generos"></div>
-      <div class="grid3">
-        <div><label>Talla jersey *</label><select id="tallaJersey"></select></div>
-        <div id="wrapBadana"><label>Talla badana *</label><select id="tallaBadana"></select></div>
-        <div><label>Talla medias *</label><select id="tallaMedias"></select></div>
-        <div id="wrapJersey2" class="hidden"><label id="lblJersey2">Talla jersey adicional *</label><select id="tallaJersey2"></select></div>
-      </div>
-    </div>
-    <div class="card">
-      <h2><span class="n">4</span>¿Qué pago vas a hacer?</h2>
-      <p class="sub" id="subPagos">Toca el pago que corresponde al comprobante que vas a adjuntar.</p>
-      <div class="calendario" id="calendario"></div>
-      <div class="pagos" id="pagos"></div>
-      <div class="resumen-sel" id="resumenSel"></div>
-    </div>
-    <div class="card">
-      <h2><span class="n">5</span>Paga y adjunta el soporte</h2>
-      <p class="sub">Haz la transferencia y luego sube el comprobante.</p>
-      <div class="nequi">
-        <div class="tit"><span class="logo-n">Nequi</span> Datos para el pago</div>
-        <div class="dato">
-          <div><small>Número Nequi / Llave</small><b id="llave">3012648660</b></div>
-          <button type="button" class="copiar" id="btnCopiar">Copiar</button>
+
+    <div id="flujo" class="hidden">
+      <div class="card">
+        <h2><span class="n">2</span>Tu pedido</h2>
+        <p class="sub">Esta es la información registrada. No se puede modificar.</p>
+        <div class="pedido" id="pedido"></div>
+        <div id="wrapColor" class="hidden">
+          <div style="font-size:14px;font-weight:600;margin-top:16px">Color del jersey *</div>
+          <div style="font-size:12.5px;color:var(--muted)">Tu registro no tiene color. Elígelo para continuar.</div>
+          <div class="colores" id="colores"></div>
         </div>
-        <p>Paga desde Nequi o desde cualquier banco usando la llave. Antes de confirmar, revisa que el valor sea el del pago que elegiste en el paso 4.</p>
+        <div class="resumen" id="kpis"></div>
       </div>
-      <label class="drop" id="drop">
-        <input type="file" id="archivo" accept="image/*,application/pdf">
-        <div class="ico">📎</div>
-        <div><b>Toca para adjuntar</b> o arrastra el comprobante aquí</div>
-        <small>Imagen (JPG, PNG) o PDF. Máximo <span id="maxMb">5</span> MB.</small>
-      </label>
-      <div class="preview" id="preview">
-        <img id="prevImg" alt="">
-        <div><div id="prevName" style="font-size:14px"></div><small id="prevSize" style="color:var(--muted)"></small></div>
-        <button type="button" class="x" id="quitar" title="Quitar">✕</button>
+
+      <div class="card">
+        <h2><span class="n">3</span>¿Qué pago vas a hacer?</h2>
+        <p class="sub">Paga la siguiente cuota o todo tu saldo de una vez.</p>
+        <div class="calendario" id="calendario"></div>
+        <div class="pagos" id="pagos"></div>
+        <div class="resumen-sel" id="resumenSel"></div>
       </div>
+
+      <div class="card">
+        <h2><span class="n">4</span>Paga y adjunta el soporte</h2>
+        <p class="sub">Haz la transferencia y luego sube el comprobante.</p>
+        <div class="nequi">
+          <div class="tit"><span class="logo-n">Nequi</span> Datos para el pago</div>
+          <div class="dato">
+            <div><small>Número Nequi / Llave</small><b id="llave">3012648660</b></div>
+            <button type="button" class="copiar" id="btnCopiar">Copiar</button>
+          </div>
+          <p>Paga desde Nequi o desde cualquier banco usando la llave. Antes de confirmar, revisa que el valor sea el del pago que elegiste en el paso 3.</p>
+        </div>
+        <label class="drop" id="drop">
+          <input type="file" id="archivo" accept="image/*,application/pdf">
+          <div class="ico">📎</div>
+          <div><b>Toca para adjuntar</b> o arrastra el comprobante aquí</div>
+          <small>Imagen (JPG, PNG) o PDF. Máximo <span id="maxMb">5</span> MB.</small>
+        </label>
+        <div class="preview" id="preview">
+          <img id="prevImg" alt="">
+          <div><div id="prevName" style="font-size:14px"></div><small id="prevSize" style="color:var(--muted)"></small></div>
+          <button type="button" class="x" id="quitar" title="Quitar">✕</button>
+        </div>
+      </div>
+
+      <div class="card terminos">
+        <h2><span class="n">5</span>Términos y condiciones</h2>
+        <p class="sub">Debes aceptarlos para enviar tu pago. <span class="ver">Versión <span id="tycVersion"></span></span></p>
+        <details class="tyc-box">
+          <summary>
+            <span class="tyc-ico" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>
+            </span>
+            <span class="tyc-txt"><span class="lbl-abrir">Leer términos y condiciones</span><span class="lbl-cerrar">Ocultar términos y condiciones</span><small>Toca para desplegar</small></span>
+            <span class="chev" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </summary>
+          <ol class="tyc">
+            <li><b>Producción a cargo de Suarez Clothing.</b> El uniforme es diseñado, producido y entregado por Suarez Clothing. La administración de 515 actúa únicamente como organizadora del pedido colectivo y del recaudo de los pagos.</li>
+            <li><b>Calidad del producto.</b> La administración de 515 no es responsable por la calidad, los materiales, las tallas ni el proceso de producción de las prendas.</li>
+            <li><b>Producción cerrada.</b> El pedido ya fue enviado a producción. No se reciben pedidos nuevos, primeros pagos ni cambios de tallas, color, manga u opción de compra.</li>
+            <li><b>Tiempo de entrega.</b> La entrega estimada es de <b>30 días hábiles</b> contados a partir del pago del anticipo del 50% a Suarez Clothing. Los tiempos dependen exclusivamente de Suarez Clothing y pueden variar.</li>
+            <li><b>Garantías y reclamos.</b> Cualquier reclamo por garantía, defectos de fabricación o diferencias en tallas debe gestionarse directamente con Suarez Clothing, según sus políticas.</li>
+            <li><b>Orden de los pagos.</b> La cuota 3 solo se puede reportar después de la cuota 2. También puedes pagar todo tu saldo pendiente en un solo pago. Si un pago es rechazado, debes reportarlo de nuevo antes de continuar.</li>
+            <li><b>Fechas de pago.</b> Segundo pago hasta el <b>15 de diciembre</b> y tercer pago hasta el <b>15 de enero</b>.</li>
+            <li><b>Formas de pago.</b> Los pagos se hacen por Nequi o con la llave <b>3012648660</b>. El uniforme se entrega solo cuando el valor total esté pagado.</li>
+            <li><b>Verificación de pagos.</b> Cada pago queda <i>Pendiente</i> hasta que la administración verifique el soporte.</li>
+            <li><b>Datos personales.</b> Tus datos se usan únicamente para gestionar el pedido, los pagos y la entrega del uniforme.</li>
+          </ol>
+        </details>
+        <label class="check acepta"><input type="checkbox" id="acepto"> <span>He leído y <b>acepto los términos y condiciones</b>. Entiendo que la administración de 515 no es responsable de la calidad ni de la producción del uniforme, y que la entrega y las garantías dependen de Suarez Clothing.</span></label>
+      </div>
+
+      <button class="btn" id="btnEnviar" type="submit">Enviar pago</button>
     </div>
-    <div class="card terminos">
-      <h2><span class="n">6</span>Términos y condiciones</h2>
-      <p class="sub">Debes aceptarlos para enviar tu pago. <span class="ver">Versión <span id="tycVersion"></span></span></p>
-      <details class="tyc-box">
-        <summary>
-          <span class="tyc-ico" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>
-          </span>
-          <span class="tyc-txt"><span class="lbl-abrir">Leer términos y condiciones</span><span class="lbl-cerrar">Ocultar términos y condiciones</span><small>Toca para desplegar</small></span>
-          <span class="chev" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </span>
-        </summary>
-        <ol class="tyc">
-          <li><b>Producción a cargo de Suarez Clothing.</b> El uniforme es diseñado, producido y entregado por Suarez Clothing. La administración de 515 actúa únicamente como organizadora del pedido colectivo y del recaudo de los pagos.</li>
-          <li><b>Calidad del producto.</b> La administración de 515 no es responsable por la calidad, los materiales, las tallas ni el proceso de producción de las prendas.</li>
-          <li><b>Anticipo e inicio de la producción.</b> El pedido se enviará a producción solo cuando se haya recaudado <b>al menos el 50% del valor total de la producción</b>, que se entregará a Suarez Clothing como anticipo.</li>
-          <li><b>Tiempo de entrega.</b> La entrega estimada es de <b>30 días hábiles</b> contados a partir del pago del anticipo del 50% a Suarez Clothing. Los tiempos dependen exclusivamente de Suarez Clothing y pueden variar.</li>
-          <li><b>Garantías y reclamos.</b> Cualquier reclamo por garantía, defectos de fabricación o diferencias en tallas debe gestionarse directamente con Suarez Clothing, según sus políticas.</li>
-          <li><b>Precios y cantidad mínima.</b> Los precios publicados incluyen IVA y se mantienen solo si se alcanza un pedido mínimo de <span class="minimo">50</span> unidades de cada prenda. Si no se alcanza, los precios pueden variar.</li>
-          <li><b>Plan de cuotas.</b> Uniforme completo: $220.000 + $175.000 + $175.000. Jersey + Medias: 50% ($127.500) + 25% ($63.750) + 25% ($63.750).</li>
-          <li><b>Orden de los pagos.</b> Las cuotas se pagan en orden: la cuota 2 solo se puede reportar después de la cuota 1, y la cuota 3 después de la cuota 2. Si un pago es rechazado, debes reportarlo de nuevo antes de continuar.</li>
-          <li><b>Fechas de pago.</b> Primer pago hasta el <b>30 de noviembre</b>, segundo pago hasta el <b>15 de diciembre</b> y tercer pago hasta el <b>15 de enero</b>. El pago total de una sola vez debe hacerse hasta el <b>30 de noviembre</b>.</li>
-          <li><b>Jersey manga larga.</b> Tiene un valor adicional de <span class="extraTxt">$20.000</span> por cada jersey. Si pagas en cuotas, este valor se suma a la primera cuota; si haces pago total, se incluye en ese pago.</li>
-          <li><b>Colores del jersey.</b> El jersey se produce en <b>Vinotinto</b> o <b>Gris</b>. Los tonos que ves en pantalla son una referencia y el color final depende de Suarez Clothing.</li>
-          <li><b>Jersey adicional.</b> Puedes agregar un segundo jersey por <span class="precioAdic">$220.000</span>, que se produce en el color que no escogiste para el primero y con el mismo tipo de manga. En cuotas se reparte 50% / 25% / 25% (<span id="tycAdicCuotas">$110.000 + $55.000 + $55.000</span>).</li>
-          <li><b>Formas de pago.</b> Los pagos se hacen por Nequi o con la llave <b>3012648660</b>. Puedes pagar en cuotas o hacer un pago total de una sola vez. El uniforme se entrega solo cuando el valor total esté pagado.</li>
-          <li><b>Tallas y opciones.</b> La talla, el color, el tipo de manga, el jersey adicional y la opción de compra son responsabilidad de quien compra. Una vez enviado el pedido a producción, no se aceptan cambios.</li>
-          <li><b>Verificación de pagos.</b> Cada pago queda <i>Pendiente</i> hasta que la administración verifique el soporte.</li>
-          <li><b>Datos personales.</b> Tus datos se usan únicamente para gestionar el pedido, los pagos y la entrega del uniforme.</li>
-        </ol>
-      </details>
-      <label class="check acepta"><input type="checkbox" id="acepto"> <span>He leído y <b>acepto los términos y condiciones</b>. Entiendo que la administración de 515 no es responsable de la calidad ni de la producción del uniforme, que el pedido se hará al recaudar al menos el 50% del total de la producción, y que la entrega (30 días hábiles después del anticipo) y las garantías dependen de Suarez Clothing.</span></label>
-    </div>
-    <button class="btn" id="btnEnviar" type="submit">Enviar pago</button>
     <div class="msg" id="msgRegistro"></div>
   </form>
+
   <section id="secConsulta" class="hidden">
     <div class="card">
       <h2>Consulta tus pagos</h2>
@@ -331,56 +288,43 @@
     </div>
   </section>
   <footer>Cinco Quince 515 · Uniforme oficial por Suarez Clothing<br>
-  Pagos por Nequi / llave 3012648660 · Fechas: 30 nov, 15 dic y 15 ene<br>Precios sujetos a un pedido mínimo de <span class="minimo">50</span> unidades por prenda.</footer>
+  Pagos por Nequi / llave 3012648660 · Cuota 2: 15 dic · Cuota 3: 15 ene</footer>
 </div>
 <script>
-/* ====== CONFIGURA AQUÍ LA URL DE TU APPS SCRIPT (termina en /exec) ====== */
+/* ====== URL DE TU APPS SCRIPT (termina en /exec) ====== */
 const API_URL = 'https://script.google.com/macros/s/AKfycbyx9LVfHAcbe59r1vZibh6lK_jGYnH2t8AFWjdEl7b5EJiIFmbyRJKXxaWgGdYbLrJG/exec';
-const TYC_VERSION = 'v8-2026-11';
+const TYC_VERSION = 'v9-2026-11';
 let CFG = {
   opciones:{
-    COMPLETO:{nombre:'Uniforme completo',detalle:'Jersey Performance + Badana Pro + Medias',
-      prendas:[['Jersey Performance',220000],['Badana Pro',325000],['Medias',35000]],
-      precioLista:580000,total:560000,pagos:[220000,175000,175000]},
-    JERSEY_MEDIAS:{nombre:'Jersey + Medias',detalle:'Jersey Performance + Medias',
-      prendas:[['Jersey Performance',220000],['Medias',35000]],
-      precioLista:255000,total:255000,pagos:[127500,63750,63750]}
+    COMPLETO:{nombre:'Uniforme completo',total:560000,pagos:[220000,175000,175000]},
+    JERSEY_MEDIAS:{nombre:'Jersey + Medias',total:255000,pagos:[127500,63750,63750]}
   },
-  generos:['Hombre','Mujer'],
-  tallas:['XS','S','M','L','XL','XXL'], tallasMedias:['S-M','L-XL'],
-  mangaLargaExtra:20000, maxMb:5, minimo:50,
-  adicional:{ precio:220000, pagos:[110000,55000,55000] }   // Jersey adicional: 50% + 25% + 25%
+  mangaLargaExtra:20000, maxMb:5,
+  adicional:{ precio:220000, pagos:[110000,55000,55000] }
 };
-/* ====== COLORES DEL JERSEY ====== */
-const COLORES = [
-  { nombre:'Vinotinto', hex:'#6d1a2c' },
-  { nombre:'Gris',      hex:'#8a8f98' }
-];
-/* ====== FECHAS LÍMITE DE PAGO ====== */
-const FECHAS_PAGO = [
-  { corta:'30 nov', larga:'30 de noviembre' },
-  { corta:'15 dic', larga:'15 de diciembre' },
-  { corta:'15 ene', larga:'15 de enero' }
-];
-const FECHA_TOTAL = FECHAS_PAGO[0];
-const ICONO_GENERO = { Hombre:'♂', Mujer:'♀' };
+const COLORES = [ { nombre:'Vinotinto', hex:'#6d1a2c' }, { nombre:'Gris', hex:'#8a8f98' } ];
+const FECHAS_PAGO = [ { corta:'30 nov' }, { corta:'15 dic' }, { corta:'15 ene' } ];
 const $ = id => document.getElementById(id);
 const cop = n => '$' + Number(n||0).toLocaleString('es-CO');
-const state = { opcion:null, manga:'Corta', color:null, adicional:false, genero:null, pago:null, archivo:null, existente:null };
-const etiquetaPago = p => p === 'TOTAL' ? 'Pago total' : 'Cuota ' + p;
-const otroColor = c => { const o = COLORES.find(x => x.nombre !== c); return o ? o.nombre : ''; };
 const hexDe = c => (COLORES.find(x => x.nombre === c) || {}).hex || '#555';
+const etiquetaPago = p => p === 'TOTAL' ? 'Pago total' : p === 'SALDO' ? 'Pago total del saldo' : 'Cuota ' + p;
+const state = { r:null, pago:null, color:null, archivo:null };
 
-/** Plan de pagos real: opción + jersey adicional (50/25/25) + manga larga por jersey en la cuota 1. */
+/** Plan real: opción + jersey adicional (50/25/25) + manga larga por jersey en la cuota 1. */
 function plan(k, manga, adicional){
   const o = CFG.opciones[k]; if (!o) return null;
-  const A = CFG.adicional, nJ = adicional ? 2 : 1;
-  const extra = manga === 'Larga' ? CFG.mangaLargaExtra * nJ : 0;
-  return {
-    total: o.total + (adicional ? A.precio : 0) + extra,
-    pagos: o.pagos.map((v,i) => v + (adicional ? A.pagos[i] : 0) + (i === 0 ? extra : 0)),
-    extra, adicional
-  };
+  const A = CFG.adicional, extra = manga === 'Larga' ? CFG.mangaLargaExtra * (adicional ? 2 : 1) : 0;
+  return { total: o.total + (adicional ? A.precio : 0) + extra,
+    pagos: o.pagos.map((v,i) => v + (adicional ? A.pagos[i] : 0) + (i === 0 ? extra : 0)) };
+}
+/** Estado de cuotas a partir de los pagos no rechazados. */
+function estadoCuotas(r){
+  const activos = r.pagos.filter(x => x.estado !== 'Rechazado');
+  const rep = {}; activos.forEach(x => rep[x.numero] = x.estado);
+  const p = plan(r.opcion, r.manga === 'Larga' ? 'Larga' : 'Corta', !!r.adicional);
+  const cubierto = !!(rep.TOTAL || rep.SALDO);
+  const pendientes = cubierto ? [] : [1,2,3].filter(n => !rep[n]);
+  return { rep, p, cubierto, pendientes, saldo: pendientes.reduce((s,n) => s + p.pagos[n-1], 0) };
 }
 
 document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
@@ -391,198 +335,115 @@ document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
   $('secConsulta').classList.toggle('hidden', reg);
 });
 
-/* ---------- Opciones de compra ---------- */
-function renderOpciones(){
-  $('opciones').innerHTML = Object.entries(CFG.opciones).map(([k,o]) => {
-    const desc = o.precioLista > o.total;
-    return `<div class="sel-card opt" data-k="${k}" role="radio" tabindex="0">
-      <div class="top"><h3>${o.nombre}</h3><span class="dot"></span></div>
-      <ul>${(o.prendas||[]).map(p=>`<li><span>${p[0]}</span><span>${cop(p[1])}</span></li>`).join('')}</ul>
-      ${desc ? `<div class="old">${cop(o.precioLista)}</div>` : ''}
-      <div class="price">${cop(o.total)}${desc ? `<span class="desc">Ahorras ${cop(o.precioLista-o.total)}</span>` : ''}</div>
-      <div class="plan">Pago total hasta el ${FECHA_TOTAL.corta}, o ${o.pagos.length} cuotas: ${o.pagos.map((v,i)=>cop(v)+' ('+FECHAS_PAGO[i].corta+')').join(' + ')}</div>
-    </div>`;
-  }).join('');
-  document.querySelectorAll('.opt').forEach(el => el.onclick = () => {
-    if (el.classList.contains('lock')) return;
-    seleccionarOpcion(el.dataset.k);
-  });
-}
-function seleccionarOpcion(k){
-  state.opcion = k; state.pago = null;
-  document.querySelectorAll('.opt').forEach(el => el.classList.toggle('sel', el.dataset.k === k));
-  $('wrapBadana').classList.toggle('hidden', k !== 'COMPLETO');
-  renderAdicional(); renderPagos();
-}
-
-/* ---------- Color ---------- */
-function renderColores(){
-  $('colores').innerHTML = COLORES.map(c => `
-    <div class="sel-card color" data-c="${c.nombre}" role="radio" tabindex="0">
-      <span class="dot"></span><div><b>${c.nombre}</b><small>Jersey Performance</small></div>
-      <span class="swatch" style="background:${c.hex}"></span>
-    </div>`).join('');
-  document.querySelectorAll('.color').forEach(el => el.onclick = () => {
-    if (el.classList.contains('lock')) return;
-    seleccionarColor(el.dataset.c);
-  });
-  if (state.color) seleccionarColor(state.color);
-}
-function seleccionarColor(c){
-  state.color = c;
-  document.querySelectorAll('.color').forEach(el => el.classList.toggle('sel', el.dataset.c === c));
-  renderAdicional();
-}
-
-/* ---------- Manga ---------- */
-function renderMangas(){
-  const ex = CFG.mangaLargaExtra;
-  $('mangas').innerHTML = `
-    <div class="sel-card manga" data-m="Corta" role="radio" tabindex="0">
-      <span class="dot"></span><div><b>Manga corta</b><small>Incluida en el precio</small></div><span class="extra">$0</span>
-    </div>
-    <div class="sel-card manga" data-m="Larga" role="radio" tabindex="0">
-      <span class="dot"></span><div><b>Manga larga</b><small>Por jersey · se suma a la 1ª cuota o al pago total</small></div><span class="extra">+${cop(ex)}</span>
-    </div>`;
-  document.querySelectorAll('.manga').forEach(el => el.onclick = () => {
-    if (el.classList.contains('lock')) return;
-    seleccionarManga(el.dataset.m);
-  });
-  document.querySelectorAll('.extraTxt').forEach(el => el.textContent = cop(ex));
-  seleccionarManga(state.manga);
-}
-function seleccionarManga(m){
-  state.manga = m; state.pago = null;
-  document.querySelectorAll('.manga').forEach(el => el.classList.toggle('sel', el.dataset.m === m));
-  renderAdicional(); renderPagos();
-}
-
-/* ---------- Jersey adicional ---------- */
-function renderAdicional(){
-  const A = CFG.adicional, el = $('adicional');
-  document.querySelectorAll('.precioAdic').forEach(x => x.textContent = cop(A.precio));
-  $('tycAdicCuotas').textContent = A.pagos.map(cop).join(' + ');
-  const listo = state.opcion && state.color;
-  el.classList.toggle('dis', !listo && !state.adicional);
-  el.classList.toggle('sel', state.adicional);
-  const c2 = otroColor(state.color);
-  if (!listo) {
-    $('adicionalTxt').textContent = 'Primero elige tu opción de compra y el color del jersey.';
-    $('adicionalSwatch').classList.add('hidden');
-  } else {
-    $('adicionalTxt').innerHTML = `Segundo Jersey Performance en <b style="display:inline;font-size:12px;color:var(--txt)">${c2}</b> (el color que no escogiste), manga ${state.manga.toLowerCase()}${state.manga==='Larga'?' (+'+cop(CFG.mangaLargaExtra)+')':''}.<br>En cuotas: ${A.pagos.map(cop).join(' + ')}`;
-    $('adicionalSwatch').style.background = hexDe(c2);
-    $('adicionalSwatch').classList.remove('hidden');
-  }
-  $('wrapJersey2').classList.toggle('hidden', !state.adicional);
-  $('lblJersey2').textContent = `Talla jersey adicional${c2 && state.color ? ' (' + c2 + ')' : ''} *`;
-}
-$('adicional').onclick = () => {
-  const el = $('adicional');
-  if (el.classList.contains('lock') || el.classList.contains('dis')) return;
-  state.adicional = !state.adicional; state.pago = null;
-  if (!state.adicional) $('tallaJersey2').value = '';
-  renderAdicional(); renderPagos();
+/* ---------- 1. Validación por cédula ---------- */
+$('cedula').addEventListener('input', () => {
+  $('cedula').value = $('cedula').value.replace(/\D/g,'');
+  if (state.r) ocultarFlujo();
+});
+$('cedula').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('btnValidar').click(); } });
+$('btnValidar').onclick = async () => {
+  const c = $('cedula').value.replace(/\D/g,'');
+  ocultarFlujo();
+  if (c.length < 5) return msg('msgValidar','err','Ingresa un número de cédula válido.');
+  const btn = $('btnValidar'); btn.disabled = true; btn.innerHTML = '<span class="loader"></span>Validando';
+  try{
+    const r = await api('consulta', {cedula:c});
+    if (!r.ok) throw new Error(r.error);
+    if (!r.existe)
+      return msg('msgValidar','err','No encontramos un pedido con esta cédula. <b>La producción ya cerró</b> y no se reciben pedidos nuevos. Si crees que es un error, escribe a la administración de 515.');
+    const e = estadoCuotas(r);
+    if (!e.rep[1] && !e.cubierto)
+      return msg('msgValidar','err',`Hola <b>${String(r.nombre).split(' ')[0]}</b>, no encontramos tu primer pago activo (puede estar rechazado). Como la producción ya cerró, comunícate con la administración de 515 para revisar tu caso.`);
+    if (e.cubierto || !e.pendientes.length)
+      return msg('msgValidar','ok',`✅ <b>${String(r.nombre).split(' ')[0]}</b>, ya reportaste todos tus pagos. Consulta su estado en "Consultar mis pagos".`);
+    state.r = r; state.color = r.color || null;
+    msg('msgValidar','ok',`👋 Hola <b>${String(r.nombre).split(' ')[0]}</b>, cédula validada. Te faltan <b>${cop(e.saldo)}</b>.`, false);
+    mostrarFlujo();
+  }catch(ex){
+    msg('msgValidar','err','No pudimos validar la cédula: ' + ex.message);
+  }finally{ btn.disabled = false; btn.textContent = 'Validar'; }
 };
-
-/* ---------- Género y tallas ---------- */
-function renderGeneros(){
-  $('generos').innerHTML = CFG.generos.map(g => `
-    <div class="sel-card genero" data-g="${g}" role="radio" tabindex="0">
-      <span class="dot"></span><span class="ico">${ICONO_GENERO[g]||''}</span>${g}
-    </div>`).join('');
-  document.querySelectorAll('.genero').forEach(el => el.onclick = () => {
-    if (el.classList.contains('lock')) return;
-    seleccionarGenero(el.dataset.g);
-  });
+function ocultarFlujo(){
+  state.r = null; state.pago = null; state.color = null;
+  $('flujo').classList.add('hidden'); $('msgValidar').style.display = 'none';
 }
-function seleccionarGenero(g){
-  state.genero = g;
-  document.querySelectorAll('.genero').forEach(el => el.classList.toggle('sel', el.dataset.g === g));
-}
-function renderTallas(){
-  const opts = l => '<option value="">Selecciona</option>' + l.map(t=>`<option>${t}</option>`).join('');
-  ['tallaJersey','tallaBadana','tallaJersey2'].forEach(id => $(id).innerHTML = opts(CFG.tallas));
-  $('tallaMedias').innerHTML = opts(CFG.tallasMedias || ['S-M','L-XL']);
+function mostrarFlujo(){
+  renderPedido(); renderPagos();
+  $('flujo').classList.remove('hidden');
 }
 
-/* ---------- Calendario ---------- */
-function renderCalendario(){
-  const p = plan(state.opcion, state.manga, state.adicional);
-  $('calendario').innerHTML = `
-    <div class="cal-tit">📅 Fechas de pago · en orden</div>
-    <div class="cal-steps">
-      ${FECHAS_PAGO.map((f,i) => `<div class="cal-step">
-        <span class="num">${i+1}</span>
-        <div><div class="dia">${f.corta}</div>${p ? `<div class="monto">${cop(p.pagos[i])}</div>` : ''}</div>
-      </div>`).join('')}
-    </div>
-    <div class="cal-nota">Pago total${p?' ('+cop(p.total)+')':''}: hasta el ${FECHA_TOTAL.corta}. Las cuotas se reportan en orden: 1 → 2 → 3.</div>`;
-}
-
-/* ---------- Pagos (con orden obligatorio) ---------- */
-function renderPagos(){
-  const o = CFG.opciones[state.opcion];
-  const p = plan(state.opcion, state.manga, state.adicional);
-  renderCalendario();
-  $('resumenSel').style.display = 'none';
-  if(!o){
-    $('pagos').innerHTML = '<div class="vacio" style="grid-column:1/-1">👆 Primero elige en el paso 2 qué quieres comprar y aquí aparecerán tus opciones de pago.</div>';
-    return;
+/* ---------- 2. Pedido (solo lectura) ---------- */
+function renderPedido(){
+  const r = state.r, o = CFG.opciones[r.opcion] || {nombre:r.opcion};
+  const manga = r.manga === 'Larga' ? 'Larga' : 'Corta', e = estadoCuotas(r);
+  const it = (l, v, full) => `<div class="it ${full?'full':''}"><small>${l}</small><b>${v}</b></div>`;
+  $('pedido').innerHTML =
+    it('Nombre', r.nombre, true) +
+    it('Opción', o.nombre) + it('Género', r.genero || '—') +
+    it('Jersey', `${r.color ? `<span class="swatch" style="background:${hexDe(r.color)}"></span>${r.color}` : 'Sin color'} · Manga ${manga.toLowerCase()}`) +
+    it('Tallas', `Jersey ${r.tallas.jersey}${r.opcion==='COMPLETO' ? ' · Badana '+r.tallas.badana : ''} · Medias ${r.tallas.medias}`) +
+    (r.adicional ? it('Jersey adicional', `<span class="swatch" style="background:${hexDe(r.colorAdicional)}"></span>${r.colorAdicional} · Talla ${r.tallas.jerseyAdicional || '—'}`, true) : '');
+  $('kpis').innerHTML = `
+    <div class="kpi"><small>Total pedido</small><div>${cop(e.p.total)}</div></div>
+    <div class="kpi"><small>Reportado</small><div>${cop(r.reportado)}</div></div>
+    <div class="kpi"><small>Saldo</small><div style="color:var(--accent2)">${cop(e.saldo)}</div></div>`;
+  // Registros antiguos sin color: se pide el color (solo en ese caso)
+  $('wrapColor').classList.toggle('hidden', !!r.color);
+  if (!r.color) {
+    $('colores').innerHTML = COLORES.map(c => `<div class="sel-card color ${state.color===c.nombre?'sel':''}" data-c="${c.nombre}" role="radio" tabindex="0">
+      <span class="dot"></span><b>${c.nombre}</b><span class="swatch" style="background:${c.hex}"></span></div>`).join('');
+    document.querySelectorAll('.color').forEach(el => el.onclick = () => {
+      state.color = el.dataset.c;
+      document.querySelectorAll('.color').forEach(x => x.classList.toggle('sel', x === el));
+    });
   }
-  const ex = state.existente;
-  const activos = ex ? ex.pagos.filter(x => x.estado !== 'Rechazado') : [];
-  const reportados = {};
-  activos.forEach(x => reportados[x.numero] = x.estado);
-  const pagoTotalHecho = reportados['TOTAL'];
-  const yaInicioCuotas = activos.some(x => x.numero !== 'TOTAL');
-  const extras = [];
-  if (state.adicional) extras.push('jersey adicional');
-  if (state.manga === 'Larga') extras.push('manga larga');
-  $('subPagos').textContent = `${o.nombre}${extras.length ? ' + ' + extras.join(' + ') : ''}: paga el total de una vez o la cuota que sigue.`;
+}
+
+/* ---------- 3. Pagos: solo cuota 2, cuota 3 (en orden) o saldo total ---------- */
+function renderPagos(){
+  const e = estadoCuotas(state.r), p = e.p;
+  $('resumenSel').style.display = 'none'; state.pago = null;
+  $('calendario').innerHTML = `
+    <div class="cal-tit">📅 Fechas de pago</div>
+    <div class="cal-steps">${FECHAS_PAGO.map((f,i) => `<div class="cal-step ${i===0?'cerrada':''}">
+      <span class="num">${i===0?'✓':i+1}</span>
+      <div><div class="dia">${i===0?'Cuota 1 · cerrada':f.corta}</div><div class="monto">${cop(p.pagos[i])}</div></div></div>`).join('')}
+    </div>
+    <div class="cal-nota">El primer pago ya cerró. La cuota 3 se habilita después de reportar la cuota 2.</div>`;
 
   let html = '';
-  if (!yaInicioCuotas) {
-    html += `<div class="sel-card pago total ${pagoTotalHecho?'done':''}" data-n="TOTAL" role="radio" tabindex="0">
-      <div class="izq">${pagoTotalHecho?'':'<span class="dot"></span>'}
-        <div><span class="lbl">Pago total · una sola vez</span><small>Pagas todo en un solo pago${extras.length?' (incluye '+extras.join(' y ')+')':''}</small><small class="lim">Hasta el ${FECHA_TOTAL.corta}</small></div></div>
-      <div style="text-align:right"><b>${cop(p.total)}</b>
-        ${pagoTotalHecho?`<div><span class="tag ${pagoTotalHecho}">Ya reportado · ${pagoTotalHecho}</span></div>`:''}</div>
+  if (e.pendientes.length >= 2) {
+    html += `<div class="sel-card pago total" data-n="SALDO" role="radio" tabindex="0">
+      <div class="izq"><span class="dot"></span>
+        <div><span class="lbl">Pago total del saldo</span><small>Pagas ${e.pendientes.map(n => 'cuota '+n).join(' + ')} en un solo pago</small></div></div>
+      <div style="text-align:right"><b>${cop(e.saldo)}</b></div>
+    </div><div class="separador">o paga por cuotas</div>`;
+  }
+  html += [2,3].map(n => {
+    const est = e.rep[n], bloq = !est && !e.rep[n-1];
+    return `<div class="sel-card pago ${est?'done':''} ${bloq?'bloq':''}" data-n="${n}" role="radio" tabindex="0">
+      <div class="head"><span class="lbl">Cuota ${n}</span>${est ? '' : bloq ? '🔒' : '<span class="dot"></span>'}</div>
+      <b>${cop(p.pagos[n-1])}</b>
+      <span class="fecha">Hasta el ${FECHAS_PAGO[n-1].corta}</span>
+      <span class="tag ${est || (bloq ? 'Bloqueada' : 'Disponible')}">${est ? 'Ya reportado · '+est : bloq ? 'Primero la cuota '+(n-1) : 'Disponible'}</span>
     </div>`;
-  }
-  if (!pagoTotalHecho) {
-    if (!yaInicioCuotas) html += '<div class="separador">o paga en cuotas</div>';
-    html += p.pagos.map((v,i) => {
-      const n = i+1, est = reportados[n];
-      const bloq = !est && n > 1 && !reportados[n-1];
-      const notas = [];
-      if (i === 0 && p.extra) notas.push(`Incluye +${cop(p.extra)} manga larga`);
-      if (p.adicional) notas.push(`Incluye ${cop(CFG.adicional.pagos[i])} jersey adicional`);
-      return `<div class="sel-card pago ${est?'done':''} ${bloq?'bloq':''}" data-n="${n}" role="radio" tabindex="0">
-        <div class="head"><span class="lbl">Cuota ${n}</span>${est||bloq?(bloq?'🔒':''):'<span class="dot"></span>'}</div>
-        <b>${cop(v)}</b>
-        ${notas.map(t => `<span class="nota">${t}</span>`).join('')}
-        <span class="fecha">Hasta el ${FECHAS_PAGO[i].corta}</span>
-        <span class="tag ${est||(bloq?'Bloqueada':'Disponible')}">${est ? 'Ya reportado · '+est : bloq ? 'Primero la cuota '+(n-1) : 'Disponible'}</span>
-      </div>`;
-    }).join('');
-  }
+  }).join('');
   $('pagos').innerHTML = html;
+
   document.querySelectorAll('.pago').forEach(el => el.onclick = () => {
     if (el.classList.contains('done')) return;
-    if (el.classList.contains('bloq')) {
-      const n = Number(el.dataset.n);
-      return msg('msgPagoTmp', 'err', `Para pagar la cuota ${n} primero debes reportar la cuota ${n-1}.`);
-    }
-    const n = el.dataset.n;
-    state.pago = n === 'TOTAL' ? 'TOTAL' : Number(n);
-    document.querySelectorAll('.pago').forEach(x => x.classList.toggle('sel', x === el));
-    const valor = state.pago === 'TOTAL' ? p.total : p.pagos[state.pago-1];
     const r = $('resumenSel');
-    r.innerHTML = (state.pago === 'TOTAL'
-      ? `Vas a reportar el <b>pago total</b> por <b>${cop(valor)}</b> (fecha límite: ${FECHA_TOTAL.corta}). Con este pago tu pedido queda pago.`
+    if (el.classList.contains('bloq')) {
+      r.innerHTML = `🔒 Para pagar la cuota ${el.dataset.n} primero debes reportar la cuota ${el.dataset.n-1}.`;
+      r.style.display = 'block'; return;
+    }
+    state.pago = el.dataset.n === 'SALDO' ? 'SALDO' : Number(el.dataset.n);
+    document.querySelectorAll('.pago').forEach(x => x.classList.toggle('sel', x === el));
+    const valor = state.pago === 'SALDO' ? e.saldo : p.pagos[state.pago-1];
+    r.innerHTML = (state.pago === 'SALDO'
+      ? `Vas a reportar el <b>pago total del saldo</b> por <b>${cop(valor)}</b>. Con este pago tu uniforme queda pago.`
       : `Vas a reportar la <b>cuota ${state.pago}</b> por <b>${cop(valor)}</b> (fecha límite: ${FECHAS_PAGO[state.pago-1].corta}).`)
-      + `<br><small style="color:var(--muted)">Transfiere este valor a Nequi / llave <b style="color:var(--txt)">3012648660</b> (paso 5).</small>`;
+      + `<br><small style="color:var(--muted)">Transfiere este valor a Nequi / llave <b style="color:var(--txt)">3012648660</b> (paso 4).</small>`;
     r.style.display = 'block';
   });
 }
@@ -598,62 +459,6 @@ $('btnCopiar').onclick = async () => {
   const b = $('btnCopiar'); b.textContent = '¡Copiado!'; b.classList.add('ok');
   setTimeout(() => { b.textContent = 'Copiar'; b.classList.remove('ok'); }, 1800);
 };
-
-/* ---------- Usuario existente ---------- */
-let timer;
-$('cedula').addEventListener('input', () => {
-  clearTimeout(timer);
-  const c = $('cedula').value.replace(/\D/g,'');
-  $('cedula').value = c;
-  if (c.length >= 6) timer = setTimeout(() => buscarExistente(c), 700);
-  else limpiarExistente();
-});
-async function buscarExistente(c){
-  try{
-    const r = await api('consulta', {cedula:c});
-    if (!r.ok) return;
-    if (!r.existe){ limpiarExistente(); return; }
-    state.existente = r;
-    $('nombre').value = r.nombre; $('celular').value = r.celular; $('correo').value = r.correo || '';
-    ['nombre','celular','correo'].forEach(id => $(id).disabled = true);
-    const manga = r.manga === 'Larga' ? 'Larga' : 'Corta';
-    document.querySelectorAll('.opt').forEach(el => el.classList.toggle('lock', el.dataset.k !== r.opcion));
-    document.querySelectorAll('.genero').forEach(el => el.classList.toggle('lock', el.dataset.g !== r.genero));
-    document.querySelectorAll('.manga').forEach(el => el.classList.toggle('lock', el.dataset.m !== manga));
-    if (r.color) {
-      document.querySelectorAll('.color').forEach(el => el.classList.toggle('lock', el.dataset.c !== r.color));
-      state.color = r.color;
-      document.querySelectorAll('.color').forEach(el => el.classList.toggle('sel', el.dataset.c === r.color));
-    }
-    // El jersey adicional queda como se registró la primera vez
-    state.opcion = r.opcion; state.manga = manga; state.adicional = !!r.adicional;
-    $('adicional').classList.add('lock');
-    document.querySelectorAll('.opt').forEach(el => el.classList.toggle('sel', el.dataset.k === r.opcion));
-    document.querySelectorAll('.manga').forEach(el => el.classList.toggle('sel', el.dataset.m === manga));
-    $('wrapBadana').classList.toggle('hidden', r.opcion !== 'COMPLETO');
-    seleccionarGenero(r.genero);
-    renderAdicional(); renderPagos();
-    $('tallaJersey').value = r.tallas.jersey; $('tallaBadana').value = r.tallas.badana; $('tallaMedias').value = r.tallas.medias;
-    $('tallaJersey2').value = r.tallas.jerseyAdicional || '';
-    ['tallaJersey','tallaBadana','tallaMedias','tallaJersey2'].forEach(id => $(id).disabled = true);
-    const info = $('infoExistente');
-    info.style.display = 'block';
-    const nom = String(r.nombre).split(' ')[0];
-    const detalle = `${r.genero}, ${r.color ? 'color '+r.color.toLowerCase()+', ' : ''}manga ${manga.toLowerCase()}${r.adicional ? ', + jersey adicional '+(r.colorAdicional||'').toLowerCase() : ''}`;
-    const sig = (r.disponibles || []).filter(x => x !== 'TOTAL')[0];
-    info.innerHTML = r.saldo > 0
-      ? `👋 Hola <b>${nom}</b>, ya tienes registrado <b>${CFG.opciones[r.opcion].nombre}</b> (${detalle}). Llevas ${cop(r.reportado)} reportados y te faltan ${cop(r.saldo)}.${sig ? ' Tu siguiente pago es la <b>cuota '+sig+'</b>.' : ''}${r.color ? '' : '<br>🎨 Elige el color de tu jersey en el paso 2.'}`
-      : `✅ <b>${nom}</b>, ya reportaste todos tus pagos. Consulta su estado en "Consultar mis pagos".`;
-  }catch(e){}
-}
-function limpiarExistente(){
-  if (!state.existente) return;
-  state.existente = null;
-  ['nombre','celular','correo','tallaJersey','tallaBadana','tallaMedias','tallaJersey2'].forEach(id => { $(id).disabled=false; });
-  document.querySelectorAll('.opt,.genero,.manga,.color,#adicional').forEach(el => el.classList.remove('lock'));
-  $('infoExistente').style.display = 'none';
-  renderAdicional(); renderPagos();
-}
 
 /* ---------- Archivo ---------- */
 const drop = $('drop');
@@ -678,51 +483,29 @@ const toBase64 = f => new Promise((ok,ko) => { const r = new FileReader(); r.onl
 /* ---------- Envío ---------- */
 $('formRegistro').addEventListener('submit', async e => {
   e.preventDefault();
-  const d = {
-    cedula:$('cedula').value.trim(), nombre:$('nombre').value.trim().replace(/\s+/g,' '),
-    celular:$('celular').value.replace(/\D/g,''), correo:$('correo').value.trim(),
-    opcion:state.opcion, manga:state.manga, color:state.color, genero:state.genero, numeroPago:state.pago,
-    jerseyAdicional:state.adicional, tallaJerseyAdicional:$('tallaJersey2').value,
-    tallaJersey:$('tallaJersey').value, tallaBadana:$('tallaBadana').value, tallaMedias:$('tallaMedias').value,
-    aceptaTyC:$('acepto').checked, versionTyC:TYC_VERSION
-  };
+  const r = state.r;
   const err =
-    d.cedula.length < 5 ? 'Ingresa tu cédula.' :
-    d.nombre.length < 3 ? 'Ingresa tu nombre y apellido.' :
-    d.celular.length !== 10 ? 'El celular debe tener 10 dígitos.' :
-    !d.opcion ? 'Selecciona qué quieres comprar (paso 2).' :
-    !d.color ? 'Selecciona el color del jersey: Vinotinto o Gris (paso 2).' :
-    !d.genero ? 'Selecciona Hombre o Mujer (paso 3).' :
-    (!d.tallaJersey || !d.tallaMedias || (d.opcion==='COMPLETO' && !d.tallaBadana)) ? 'Selecciona tus tallas (paso 3).' :
-    (d.jerseyAdicional && !d.tallaJerseyAdicional) ? 'Selecciona la talla del jersey adicional (paso 3).' :
-    !d.numeroPago ? 'Selecciona el pago que vas a hacer (paso 4).' :
-    !state.archivo ? 'Adjunta el soporte de pago (paso 5).' :
-    !$('acepto').checked ? 'Debes aceptar los términos y condiciones (paso 6).' : '';
+    !r ? 'Primero valida tu cédula (paso 1).' :
+    (!r.color && !state.color) ? 'Selecciona el color de tu jersey (paso 2).' :
+    !state.pago ? 'Selecciona el pago que vas a hacer (paso 3).' :
+    !state.archivo ? 'Adjunta el soporte de pago (paso 4).' :
+    !$('acepto').checked ? 'Debes aceptar los términos y condiciones (paso 5).' : '';
   if (err) return msg('msgRegistro','err',err);
-  if (API_URL.startsWith('PEGA_')) return msg('msgRegistro','err','Falta configurar la URL de Apps Script (API_URL) en el código del formulario.');
   const btn = $('btnEnviar');
   btn.disabled = true; btn.innerHTML = '<span class="loader"></span>Enviando...';
   try{
-    d.archivo = { nombre:state.archivo.name, mime:state.archivo.type, base64: await toBase64(state.archivo) };
+    const d = { cedula:r.cedula, numeroPago:state.pago, color:r.color || state.color,
+      aceptaTyC:true, versionTyC:TYC_VERSION,
+      archivo:{ nombre:state.archivo.name, mime:state.archivo.type, base64: await toBase64(state.archivo) } };
     const res = await fetch(API_URL, { method:'POST', body: JSON.stringify(d) });
-    const r = leerJSON(await res.text());
-    if (!r.ok) throw new Error(r.error);
-    msg('msgRegistro','ok',`✅ ¡Listo! Recibimos tu <b>${etiquetaPago(r.numero).toLowerCase()}</b> por <b>${cop(r.valor)}</b>.<br>Código: <b>${r.id}</b>. Queda <b>Pendiente</b> hasta que verifiquemos el soporte.<br>Te falta por pagar: <b>${cop(r.resumen.saldo)}</b>.<br><small>Aceptación de términos y condiciones registrada (${TYC_VERSION}).</small>`);
-    resetForm();
+    const out = leerJSON(await res.text());
+    if (!out.ok) throw new Error(out.error);
+    msg('msgRegistro','ok',`✅ ¡Listo! Recibimos tu <b>${etiquetaPago(out.numero).toLowerCase()}</b> por <b>${cop(out.valor)}</b>.<br>Código: <b>${out.id}</b>. Queda <b>Pendiente</b> hasta que verifiquemos el soporte.<br>Te falta por pagar: <b>${cop(out.resumen.saldo)}</b>.`);
+    $('formRegistro').reset(); $('quitar').click(); ocultarFlujo();
   }catch(ex){
     msg('msgRegistro','err','No pudimos registrar el pago: ' + ex.message);
-  }finally{
-    btn.disabled = false; btn.textContent = 'Enviar pago';
-  }
+  }finally{ btn.disabled = false; btn.textContent = 'Enviar pago'; }
 });
-function resetForm(){
-  $('formRegistro').reset(); $('quitar').click(); limpiarExistente();
-  state.opcion = null; state.genero = null; state.pago = null; state.color = null; state.adicional = false;
-  document.querySelectorAll('.opt,.genero,.color').forEach(el => el.classList.remove('sel'));
-  $('wrapBadana').classList.remove('hidden');
-  $('subPagos').textContent = 'Toca el pago que corresponde al comprobante que vas a adjuntar.';
-  seleccionarManga('Corta');
-}
 
 /* ---------- Consulta ---------- */
 $('cedulaConsulta').addEventListener('keydown', e => e.key === 'Enter' && $('btnConsultar').click());
@@ -735,21 +518,18 @@ $('btnConsultar').onclick = async () => {
     const r = await api('consulta', {cedula:c});
     if (!r.ok) throw new Error(r.error);
     if (!r.existe) return msg('msgConsulta','err','No encontramos pagos registrados con esa cédula.');
-    const o = CFG.opciones[r.opcion];
+    const o = CFG.opciones[r.opcion] || {nombre:r.opcion};
     const manga = r.manga === 'Larga' ? 'Larga' : 'Corta';
-    const p = plan(r.opcion, manga, !!r.adicional);
-    const activos = r.pagos.filter(x => x.estado !== 'Rechazado');
-    const esTotal = activos.some(x => x.numero === 'TOTAL');
-    const meta = p.total;
-    const pct = Math.min(100, Math.round(r.reportado / meta * 100));
-    const fila = (lbl, v, x, lim) => `<tr><td>${lbl}</td><td>${cop(v)}</td><td>${lim}</td><td>${x?x.fecha:'—'}</td>
+    const e = estadoCuotas(r);
+    const pct = Math.min(100, Math.round(r.reportado / e.p.total * 100));
+    const lim = n => n === 'TOTAL' ? FECHAS_PAGO[0].corta : n === 'SALDO' ? '—' : FECHAS_PAGO[n-1].corta;
+    const fila = (lbl, v, x, l) => `<tr><td>${lbl}</td><td>${cop(v)}</td><td>${l}</td><td>${x?x.fecha:'—'}</td>
       <td><span class="tag ${x?x.estado:'Disponible'}">${x?x.estado:'Sin reportar'}</span>${x&&x.obs?`<div style="font-size:12px;color:var(--muted);margin-top:4px">${x.obs}</div>`:''}</td></tr>`;
-    const filas = esTotal
-      ? r.pagos.filter(x => x.numero === 'TOTAL').map(x => fila('Pago total', x.valor, x, FECHA_TOTAL.corta)).join('')
-      : p.pagos.map((v,i) => fila('Cuota '+(i+1), v, r.pagos.filter(x => x.numero === i+1).pop(), FECHAS_PAGO[i].corta)).join('');
+    const filas = r.pagos.map(x => fila(etiquetaPago(x.numero), x.valor, x, lim(x.numero))).join('')
+      + e.pendientes.map(n => fila('Cuota '+n, e.p.pagos[n-1], null, lim(n))).join('');
     $('resConsulta').innerHTML = `
       <div style="margin-top:18px"><b style="font-size:18px">${r.nombre}</b>
-      <div style="color:var(--muted);font-size:14px">${o.nombre} · ${r.genero}${r.color?' · '+r.color:''} · Manga ${manga.toLowerCase()}${esTotal?' · Pago total':''}<br>
+      <div style="color:var(--muted);font-size:14px">${o.nombre} · ${r.genero}${r.color?' · '+r.color:''} · Manga ${manga.toLowerCase()}<br>
       Tallas: Jersey ${r.tallas.jersey}${r.opcion==='COMPLETO'?' · Badana '+r.tallas.badana:''} · Medias ${r.tallas.medias}
       ${r.adicional ? `<br>+ Jersey adicional ${r.colorAdicional||''} · Talla ${r.tallas.jerseyAdicional||'—'}` : ''}</div></div>
       <div class="resumen">
@@ -785,30 +565,17 @@ async function api(action, params={}){
   const res = await fetch(`${API_URL}?${q}`);
   return leerJSON(await res.text());
 }
-function msg(id, tipo, html){
-  if (id === 'msgPagoTmp') {          // aviso corto dentro del paso 4
-    const r = $('resumenSel'); r.innerHTML = '🔒 ' + html; r.style.display = 'block'; return;
-  }
+function msg(id, tipo, html, scroll=true){
   const el = $(id); el.className = 'msg ' + tipo; el.innerHTML = html; el.style.display = 'block';
-  el.scrollIntoView({behavior:'smooth', block:'center'});
+  if (scroll) el.scrollIntoView({behavior:'smooth', block:'center'});
 }
-function pintar(){
-  $('maxMb').textContent = CFG.maxMb;
-  $('tycVersion').textContent = TYC_VERSION;
-  document.querySelectorAll('.minimo').forEach(el => el.textContent = CFG.minimo || 50);
-  renderOpciones(); renderColores(); renderGeneros(); renderTallas(); renderMangas(); renderAdicional();
-}
-pintar();
+$('maxMb').textContent = CFG.maxMb;
+$('tycVersion').textContent = TYC_VERSION;
 (async () => {
-  if (API_URL.startsWith('PEGA_')) return;
   try{
     const r = await api('config');
-    if (r.ok){
-      CFG = { opciones:r.opciones, generos:r.generos, tallas:r.tallas, tallasMedias:r.tallasMedias||['S-M','L-XL'],
-        mangaLargaExtra: r.mangaLargaExtra ?? 20000, maxMb:r.maxMb, minimo:r.minimo,
-        adicional: r.adicional || CFG.adicional };
-      pintar();
-    }
+    if (r.ok) CFG = { opciones:r.opciones, mangaLargaExtra:r.mangaLargaExtra ?? 20000, maxMb:r.maxMb || 5,
+      adicional:r.adicional || CFG.adicional };
   }catch(e){ console.warn('Usando configuración local'); }
 })();
 </script>
